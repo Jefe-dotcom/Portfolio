@@ -60,21 +60,6 @@ const Hero = () => {
     >
       {/* Animated Grid Background */}
       <div className="absolute inset-0 grid-background opacity-50"></div>
-      
-      {/* Animated Dots Pattern */}
-      <div className="absolute inset-0">
-        {[...Array(30)].map((_, i) => (
-          <div
-            key={i}
-            className="absolute w-1.5 h-1.5 rounded-full bg-[#0891B2] opacity-30 pulse"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              animationDelay: `${Math.random() * 2}s`
-            }}
-          ></div>
-        ))}
-      </div>
 
       <div className="relative z-10 text-center px-6 max-w-5xl mx-auto">
         {/* Main Title */}
