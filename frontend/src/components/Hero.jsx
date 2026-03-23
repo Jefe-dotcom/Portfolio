@@ -92,7 +92,7 @@ const Hero = () => {
 
         {/* Subtitle */}
         <p className="text-xl md:text-2xl text-[#475569] mb-8 font-light">
-          Géomaticien · Ingénieur SIG · Data Engineer
+          Data & GIS Consultant | Energy · Infrastructure · Logistics
         </p>
 
         {/* Typewriter Effect */}
