@@ -77,7 +77,7 @@ const Contact = () => {
     {
       icon: MapPin,
       label: 'Localisation',
-      value: 'Saint-Cyr-l’École, 78210',
+      value: 'Saint-Cyr-l\u2019\u00c9cole, 78210',
       link: null
     },
     {
@@ -91,22 +91,22 @@ const Contact = () => {
   return (
     <section id="contact" ref={sectionRef} className="py-24 px-6">
       <div className="max-w-5xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#F1F5F9' }}>
+        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#0F172A' }}>
           Travaillons ensemble
         </h2>
-        <p className="text-center text-[#94A3B8] mb-12 reveal">N’hésitez pas à me contacter pour discuter de vos projets</p>
+        <p className="text-center text-[#475569] mb-12 reveal">N'hésitez pas à me contacter pour discuter de vos projets</p>
 
         <div
           className="reveal p-8 rounded-2xl"
           style={{
-            background: '#111827',
-            border: '2px solid rgba(0, 212, 255, 0.2)'
+            background: '#F8FAFC',
+            border: '2px solid rgba(8, 145, 178, 0.2)'
           }}
         >
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Contact Info */}
             <div className="space-y-6">
-              <h3 className="text-2xl font-bold mb-6" style={{ color: '#F1F5F9' }}>
+              <h3 className="text-2xl font-bold mb-6" style={{ color: '#0F172A' }}>
                 Coordonnées
               </h3>
               {contactInfo.map((info, index) => {
@@ -116,24 +116,24 @@ const Contact = () => {
                     <div
                       className="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0"
                       style={{
-                        background: 'linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(59, 130, 246, 0.2))'
+                        background: 'linear-gradient(135deg, rgba(8, 145, 178, 0.15), rgba(59, 130, 246, 0.15))'
                       }}
                     >
-                      <IconComponent size={20} style={{ color: '#00D4FF' }} />
+                      <IconComponent size={20} style={{ color: '#0891B2' }} />
                     </div>
                     <div>
-                      <p className="text-sm text-[#94A3B8] mb-1">{info.label}</p>
+                      <p className="text-sm text-[#475569] mb-1">{info.label}</p>
                       {info.link ? (
                         <a
                           href={info.link}
                           target={info.icon === Linkedin ? '_blank' : undefined}
                           rel={info.icon === Linkedin ? 'noopener noreferrer' : undefined}
-                          className="text-[#F1F5F9] hover:text-[#00D4FF] transition-colors font-medium"
+                          className="text-[#0F172A] hover:text-[#0891B2] transition-colors font-medium"
                         >
                           {info.value}
                         </a>
                       ) : (
-                        <p className="text-[#F1F5F9] font-medium">{info.value}</p>
+                        <p className="text-[#0F172A] font-medium">{info.value}</p>
                       )}
                     </div>
                   </div>
@@ -143,7 +143,7 @@ const Contact = () => {
 
             {/* Contact Form */}
             <div>
-              <h3 className="text-2xl font-bold mb-6" style={{ color: '#F1F5F9' }}>
+              <h3 className="text-2xl font-bold mb-6" style={{ color: '#0F172A' }}>
                 Envoyez un message
               </h3>
               <form onSubmit={handleSubmit} className="space-y-4">
@@ -155,10 +155,10 @@ const Contact = () => {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-lg text-[#F1F5F9]"
+                    className="w-full px-4 py-3 rounded-lg text-[#0F172A]"
                     style={{
-                      background: '#0A0F1E',
-                      border: '1px solid rgba(0, 212, 255, 0.2)'
+                      background: '#FFFFFF',
+                      border: '1px solid rgba(8, 145, 178, 0.2)'
                     }}
                   />
                 </div>
@@ -170,10 +170,10 @@ const Contact = () => {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-lg text-[#F1F5F9]"
+                    className="w-full px-4 py-3 rounded-lg text-[#0F172A]"
                     style={{
-                      background: '#0A0F1E',
-                      border: '1px solid rgba(0, 212, 255, 0.2)'
+                      background: '#FFFFFF',
+                      border: '1px solid rgba(8, 145, 178, 0.2)'
                     }}
                   />
                 </div>
@@ -185,10 +185,10 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     rows={5}
-                    className="w-full px-4 py-3 rounded-lg text-[#F1F5F9] resize-none"
+                    className="w-full px-4 py-3 rounded-lg text-[#0F172A] resize-none"
                     style={{
-                      background: '#0A0F1E',
-                      border: '1px solid rgba(0, 212, 255, 0.2)'
+                      background: '#FFFFFF',
+                      border: '1px solid rgba(8, 145, 178, 0.2)'
                     }}
                   />
                 </div>
@@ -197,18 +197,18 @@ const Contact = () => {
                   disabled={isSubmitting}
                   className="w-full py-3 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2"
                   style={{
-                    background: 'linear-gradient(135deg, #00D4FF, #3B82F6)',
+                    background: 'linear-gradient(135deg, #0891B2, #3B82F6)',
                     color: '#fff',
-                    boxShadow: '0 4px 20px rgba(0, 212, 255, 0.4)'
+                    boxShadow: '0 4px 20px rgba(8, 145, 178, 0.3)'
                   }}
                   onMouseEnter={(e) => {
                     if (!isSubmitting) {
-                      e.currentTarget.style.boxShadow = '0 8px 30px rgba(0, 212, 255, 0.6)';
+                      e.currentTarget.style.boxShadow = '0 8px 30px rgba(8, 145, 178, 0.4)';
                       e.currentTarget.style.transform = 'translateY(-2px)';
                     }
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.boxShadow = '0 4px 20px rgba(0, 212, 255, 0.4)';
+                    e.currentTarget.style.boxShadow = '0 4px 20px rgba(8, 145, 178, 0.3)';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >

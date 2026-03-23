@@ -52,12 +52,12 @@ const Certifications = () => {
   ];
 
   return (
-    <section id="certifications" ref={sectionRef} className="py-24 px-6" style={{ background: 'rgba(17, 24, 39, 0.3)' }}>
+    <section id="certifications" ref={sectionRef} className="py-24 px-6" style={{ background: '#F8FAFC' }}>
       <div className="max-w-5xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#F1F5F9' }}>
+        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#0F172A' }}>
           Certifications
         </h2>
-        <p className="text-center text-[#94A3B8] mb-12 reveal">Certifications professionnelles et formations complémentaires</p>
+        <p className="text-center text-[#475569] mb-12 reveal">Certifications professionnelles et formations complémentaires</p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {certifications.map((cert, index) => (
@@ -65,8 +65,8 @@ const Certifications = () => {
               key={index}
               className="reveal p-5 rounded-xl flex items-center gap-4 glow-on-hover"
               style={{
-                background: '#111827',
-                border: '1px solid rgba(0, 212, 255, 0.1)'
+                background: '#FFFFFF',
+                border: '1px solid rgba(8, 145, 178, 0.2)'
               }}
             >
               <div
@@ -74,26 +74,26 @@ const Certifications = () => {
                 style={{
                   background:
                     cert.status === 'completed'
-                      ? 'linear-gradient(135deg, rgba(34, 197, 94, 0.2), rgba(34, 197, 94, 0.1))'
-                      : 'linear-gradient(135deg, rgba(234, 179, 8, 0.2), rgba(234, 179, 8, 0.1))'
+                      ? 'rgba(34, 197, 94, 0.15)'
+                      : 'rgba(234, 179, 8, 0.15)'
                 }}
               >
                 {cert.status === 'completed' ? (
-                  <CheckCircle size={24} style={{ color: '#22C55E' }} />
+                  <CheckCircle size={24} style={{ color: '#15803D' }} />
                 ) : (
-                  <Award size={24} style={{ color: '#EAB308' }} />
+                  <Award size={24} style={{ color: '#A16207' }} />
                 )}
               </div>
               <div className="flex-1">
-                <h3 className="text-base font-semibold mb-1" style={{ color: '#F1F5F9' }}>
+                <h3 className="text-base font-semibold mb-1" style={{ color: '#0F172A' }}>
                   {cert.name}
                 </h3>
                 <Badge
                   className="px-2 py-0.5 text-xs mono"
                   style={{
-                    background: 'rgba(0, 212, 255, 0.1)',
-                    color: '#00D4FF',
-                    border: '1px solid rgba(0, 212, 255, 0.3)',
+                    background: 'rgba(8, 145, 178, 0.1)',
+                    color: '#0891B2',
+                    border: '1px solid rgba(8, 145, 178, 0.3)',
                     borderRadius: '4px'
                   }}
                 >

@@ -52,12 +52,12 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" ref={sectionRef} className="py-24 px-6" style={{ background: 'rgba(17, 24, 39, 0.3)' }}>
+    <section id="skills" ref={sectionRef} className="py-24 px-6" style={{ background: '#F8FAFC' }}>
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#F1F5F9' }}>
+        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#0F172A' }}>
           Stack Technique
         </h2>
-        <p className="text-center text-[#94A3B8] mb-12 reveal mono">Outils et technologies maîtrisés</p>
+        <p className="text-center text-[#475569] mb-12 reveal mono">Outils et technologies maîtrisés</p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {skillCategories.map((category, catIndex) => {
@@ -67,20 +67,20 @@ const Skills = () => {
                 key={catIndex}
                 className="reveal p-6 rounded-xl glow-on-hover"
                 style={{
-                  background: '#111827',
-                  border: '1px solid rgba(0, 212, 255, 0.1)'
+                  background: '#FFFFFF',
+                  border: '1px solid rgba(8, 145, 178, 0.2)'
                 }}
               >
                 <div className="flex items-center gap-3 mb-4">
                   <div
                     className="w-12 h-12 rounded-lg flex items-center justify-center"
                     style={{
-                      background: 'linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(59, 130, 246, 0.2))'
+                      background: 'linear-gradient(135deg, rgba(8, 145, 178, 0.15), rgba(59, 130, 246, 0.15))'
                     }}
                   >
-                    <IconComponent size={24} style={{ color: '#00D4FF' }} />
+                    <IconComponent size={24} style={{ color: '#0891B2' }} />
                   </div>
-                  <h3 className="text-xl font-semibold" style={{ color: '#F1F5F9' }}>
+                  <h3 className="text-xl font-semibold" style={{ color: '#0F172A' }}>
                     {category.title}
                   </h3>
                 </div>
@@ -90,17 +90,17 @@ const Skills = () => {
                       key={skillIndex}
                       className="px-3 py-1.5 text-sm font-medium transition-all duration-300 hover:scale-105"
                       style={{
-                        background: 'rgba(0, 212, 255, 0.1)',
-                        color: '#00D4FF',
-                        border: '1px solid rgba(0, 212, 255, 0.3)',
+                        background: 'rgba(8, 145, 178, 0.1)',
+                        color: '#0891B2',
+                        border: '1px solid rgba(8, 145, 178, 0.3)',
                         borderRadius: '6px'
                       }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.background = 'rgba(0, 212, 255, 0.2)';
-                        e.currentTarget.style.boxShadow = '0 0 15px rgba(0, 212, 255, 0.4)';
+                        e.currentTarget.style.background = 'rgba(8, 145, 178, 0.2)';
+                        e.currentTarget.style.boxShadow = '0 0 15px rgba(8, 145, 178, 0.3)';
                       }}
                       onMouseLeave={(e) => {
-                        e.currentTarget.style.background = 'rgba(0, 212, 255, 0.1)';
+                        e.currentTarget.style.background = 'rgba(8, 145, 178, 0.1)';
                         e.currentTarget.style.boxShadow = 'none';
                       }}
                     >

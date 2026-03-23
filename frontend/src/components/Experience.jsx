@@ -52,7 +52,7 @@ const Experience = () => {
         "Création et déploiement de 4 applications d'analyse des données géologiques et géophysiques",
         'Traitement et contrôle qualité des données géologiques',
         "Scripts Python d'analyse statistique et spatiale",
-        'Animation d’ateliers avec les experts métiers'
+        "Animation d\u2019ateliers avec les experts métiers"
       ]
     },
     {
@@ -72,10 +72,10 @@ const Experience = () => {
   return (
     <section id="experience" ref={sectionRef} className="py-24 px-6">
       <div className="max-w-5xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#F1F5F9' }}>
+        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#0F172A' }}>
           Parcours Professionnel
         </h2>
-        <p className="text-center text-[#94A3B8] mb-16 reveal">Mon expérience dans l'industrie</p>
+        <p className="text-center text-[#475569] mb-16 reveal">Mon expérience dans l'industrie</p>
 
         <div className="timeline">
           {experiences.map((exp, index) => (
@@ -83,22 +83,22 @@ const Experience = () => {
               <div
                 className="p-6 rounded-xl glow-on-hover"
                 style={{
-                  background: '#111827',
-                  border: '1px solid rgba(0, 212, 255, 0.1)'
+                  background: '#F8FAFC',
+                  border: '1px solid rgba(8, 145, 178, 0.2)'
                 }}
               >
                 {/* Header */}
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                   <div>
-                    <h3 className="text-2xl font-bold mb-1" style={{ color: '#F1F5F9' }}>
+                    <h3 className="text-2xl font-bold mb-1" style={{ color: '#0F172A' }}>
                       {exp.position}
                     </h3>
-                    <div className="flex items-center gap-2 text-[#00D4FF] mb-2">
+                    <div className="flex items-center gap-2 text-[#0891B2] mb-2">
                       <Briefcase size={18} />
                       <span className="font-medium">{exp.company}</span>
                     </div>
                   </div>
-                  <div className="flex items-center gap-2 text-[#94A3B8] mono text-sm">
+                  <div className="flex items-center gap-2 text-[#475569] mono text-sm">
                     <Calendar size={16} />
                     <span>{exp.period}</span>
                   </div>
@@ -125,10 +125,10 @@ const Experience = () => {
                 {/* Highlights */}
                 <ul className="space-y-2">
                   {exp.highlights.map((highlight, hIndex) => (
-                    <li key={hIndex} className="flex items-start gap-3 text-[#94A3B8]">
+                    <li key={hIndex} className="flex items-start gap-3 text-[#475569]">
                       <span
                         className="mt-2 w-1.5 h-1.5 rounded-full flex-shrink-0"
-                        style={{ background: '#00D4FF' }}
+                        style={{ background: '#0891B2' }}
                       ></span>
                       <span>{highlight}</span>
                     </li>

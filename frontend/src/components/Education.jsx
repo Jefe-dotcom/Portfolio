@@ -32,9 +32,9 @@ const Education = () => {
     {
       icon: GraduationCap,
       institution: 'Institut Polytechnique UniLaSalle – Beauvais',
-      degree: 'Diplôme d’Ingénieur Data – SIG',
+      degree: 'Diplôme d\u2019Ingénieur Data – SIG',
       year: '2022',
-      color: '#00D4FF'
+      color: '#0891B2'
     },
     {
       icon: Award,
@@ -48,7 +48,7 @@ const Education = () => {
       institution: 'AXIT',
       degree: 'Certification FME (Feature Manipulation Engine – ETL)',
       year: 'Décembre 2023',
-      color: '#00D4FF'
+      color: '#0891B2'
     },
     {
       icon: Globe,
@@ -60,12 +60,12 @@ const Education = () => {
   ];
 
   return (
-    <section id="education" ref={sectionRef} className="py-24 px-6" style={{ background: 'rgba(17, 24, 39, 0.3)' }}>
+    <section id="education" ref={sectionRef} className="py-24 px-6" style={{ background: '#F8FAFC' }}>
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#F1F5F9' }}>
+        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center reveal" style={{ color: '#0F172A' }}>
           Formation
         </h2>
-        <p className="text-center text-[#94A3B8] mb-12 reveal">Parcours académique et certifications</p>
+        <p className="text-center text-[#475569] mb-12 reveal">Parcours académique et certifications</p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {education.map((item, index) => {
@@ -75,8 +75,8 @@ const Education = () => {
                 key={index}
                 className="reveal glow-on-hover"
                 style={{
-                  background: '#111827',
-                  border: '1px solid rgba(0, 212, 255, 0.1)',
+                  background: '#FFFFFF',
+                  border: '1px solid rgba(8, 145, 178, 0.2)',
                   borderRadius: '12px'
                 }}
               >
@@ -85,7 +85,7 @@ const Education = () => {
                     <div
                       className="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0"
                       style={{
-                        background: `linear-gradient(135deg, ${item.color}33, ${item.color}22)`
+                        background: `${item.color}15`
                       }}
                     >
                       <IconComponent size={28} style={{ color: item.color }} />
@@ -94,10 +94,10 @@ const Education = () => {
                       <p className="text-sm font-medium mono mb-2" style={{ color: item.color }}>
                         {item.year}
                       </p>
-                      <h3 className="text-lg font-semibold mb-2" style={{ color: '#F1F5F9' }}>
+                      <h3 className="text-lg font-semibold mb-2" style={{ color: '#0F172A' }}>
                         {item.institution}
                       </h3>
-                      <p className="text-[#94A3B8] leading-relaxed">{item.degree}</p>
+                      <p className="text-[#475569] leading-relaxed">{item.degree}</p>
                     </div>
                   </div>
                 </CardContent>

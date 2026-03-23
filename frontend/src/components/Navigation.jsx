@@ -33,9 +33,9 @@ const Navigation = ({ activeSection }) => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-[#0A0F1E]/95 backdrop-blur-lg shadow-lg' : 'bg-transparent'
+        isScrolled ? 'bg-white/95 backdrop-blur-lg shadow-lg' : 'bg-transparent'
       }`}
-      style={{ borderBottom: isScrolled ? '1px solid rgba(0, 212, 255, 0.1)' : 'none' }}
+      style={{ borderBottom: isScrolled ? '1px solid rgba(8, 145, 178, 0.15)' : 'none' }}
     >
       <div className="max-w-7xl mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
@@ -43,13 +43,13 @@ const Navigation = ({ activeSection }) => {
           <button
             onClick={() => scrollToSection('hero')}
             className="flex items-center space-x-2 text-2xl font-bold mono group"
-            style={{ color: 'var(--accent-cyan)' }}
+            style={{ color: '#0891B2' }}
           >
             <div
               className="w-10 h-10 flex items-center justify-center rounded-lg transition-all duration-300 group-hover:scale-110"
               style={{
-                background: 'linear-gradient(135deg, #00D4FF, #3B82F6)',
-                boxShadow: '0 4px 15px rgba(0, 212, 255, 0.3)'
+                background: 'linear-gradient(135deg, #0891B2, #3B82F6)',
+                boxShadow: '0 4px 15px rgba(8, 145, 178, 0.3)'
               }}
             >
               <span className="text-white font-bold">EB</span>
@@ -63,12 +63,12 @@ const Navigation = ({ activeSection }) => {
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
                 className={`text-sm font-medium transition-colors duration-300 relative group ${
-                  activeSection === link.id ? 'text-[#00D4FF]' : 'text-[#94A3B8] hover:text-[#F1F5F9]'
+                  activeSection === link.id ? 'text-[#0891B2]' : 'text-[#475569] hover:text-[#0F172A]'
                 }`}
               >
                 {link.label}
                 <span
-                  className={`absolute -bottom-1 left-0 h-0.5 bg-[#00D4FF] transition-all duration-300 ${
+                  className={`absolute -bottom-1 left-0 h-0.5 bg-[#0891B2] transition-all duration-300 ${
                     activeSection === link.id ? 'w-full' : 'w-0 group-hover:w-full'
                   }`}
                 ></span>
@@ -79,7 +79,7 @@ const Navigation = ({ activeSection }) => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden text-[#00D4FF] p-2 hover:bg-[#111827] rounded-lg transition-colors"
+            className="md:hidden text-[#0891B2] p-2 hover:bg-[#F8FAFC] rounded-lg transition-colors"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -87,15 +87,15 @@ const Navigation = ({ activeSection }) => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden mt-4 pb-4 border-t border-[rgba(0,212,255,0.1)] pt-4 space-y-3">
+          <div className="md:hidden mt-4 pb-4 border-t border-[rgba(8,145,178,0.15)] pt-4 space-y-3">
             {navLinks.map((link) => (
               <button
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
                 className={`block w-full text-left px-4 py-2 rounded-lg transition-colors ${
                   activeSection === link.id
-                    ? 'bg-[#111827] text-[#00D4FF]'
-                    : 'text-[#94A3B8] hover:bg-[#111827] hover:text-[#F1F5F9]'
+                    ? 'bg-[#F8FAFC] text-[#0891B2]'
+                    : 'text-[#475569] hover:bg-[#F8FAFC] hover:text-[#0F172A]'
                 }`}
               >
                 {link.label}

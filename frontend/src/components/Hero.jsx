@@ -66,7 +66,7 @@ const Hero = () => {
         {[...Array(30)].map((_, i) => (
           <div
             key={i}
-            className="absolute w-1 h-1 rounded-full bg-[#00D4FF] opacity-20 pulse"
+            className="absolute w-1.5 h-1.5 rounded-full bg-[#0891B2] opacity-30 pulse"
             style={{
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
@@ -81,7 +81,7 @@ const Hero = () => {
         <h1
           className="text-6xl md:text-8xl font-bold mb-6 tracking-tight"
           style={{
-            background: 'linear-gradient(135deg, #F1F5F9 0%, #00D4FF 100%)',
+            background: 'linear-gradient(135deg, #0F172A 0%, #0891B2 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
@@ -91,15 +91,15 @@ const Hero = () => {
         </h1>
 
         {/* Subtitle */}
-        <p className="text-xl md:text-2xl text-[#94A3B8] mb-8 font-light">
+        <p className="text-xl md:text-2xl text-[#475569] mb-8 font-light">
           Géomaticien · Ingénieur SIG · Data Engineer
         </p>
 
         {/* Typewriter Effect */}
         <div className="h-16 flex items-center justify-center mb-12">
-          <p className="text-2xl md:text-3xl font-semibold mono" style={{ color: '#00D4FF' }}>
+          <p className="text-2xl md:text-3xl font-semibold mono" style={{ color: '#0891B2' }}>
             {typedText}
-            <span className="inline-block w-0.5 h-8 bg-[#00D4FF] ml-1 animate-pulse"></span>
+            <span className="inline-block w-0.5 h-8 bg-[#0891B2] ml-1 animate-pulse"></span>
           </p>
         </div>
 
@@ -110,17 +110,17 @@ const Hero = () => {
             size="lg"
             className="text-base px-8 py-6 rounded-lg font-medium transition-all duration-300"
             style={{
-              background: 'linear-gradient(135deg, #00D4FF, #3B82F6)',
+              background: 'linear-gradient(135deg, #0891B2, #3B82F6)',
               color: '#fff',
-              boxShadow: '0 4px 20px rgba(0, 212, 255, 0.4)'
+              boxShadow: '0 4px 20px rgba(8, 145, 178, 0.3)'
             }}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-2px)';
-              e.currentTarget.style.boxShadow = '0 8px 30px rgba(0, 212, 255, 0.6)';
+              e.currentTarget.style.boxShadow = '0 8px 30px rgba(8, 145, 178, 0.4)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.transform = 'translateY(0)';
-              e.currentTarget.style.boxShadow = '0 4px 20px rgba(0, 212, 255, 0.4)';
+              e.currentTarget.style.boxShadow = '0 4px 20px rgba(8, 145, 178, 0.3)';
             }}
           >
             <Download className="mr-2" size={20} />
@@ -133,12 +133,12 @@ const Hero = () => {
             variant="outline"
             className="text-base px-8 py-6 rounded-lg font-medium transition-all duration-300"
             style={{
-              borderColor: '#00D4FF',
-              color: '#00D4FF',
+              borderColor: '#0891B2',
+              color: '#0891B2',
               background: 'transparent'
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.background = 'rgba(0, 212, 255, 0.1)';
+              e.currentTarget.style.background = 'rgba(8, 145, 178, 0.1)';
               e.currentTarget.style.transform = 'translateY(-2px)';
             }}
             onMouseLeave={(e) => {
@@ -154,7 +154,7 @@ const Hero = () => {
         {/* Scroll Indicator */}
         <button
           onClick={() => scrollToSection('about')}
-          className="scroll-indicator text-[#00D4FF] hover:text-[#F1F5F9] transition-colors"
+          className="scroll-indicator text-[#0891B2] hover:text-[#0F172A] transition-colors"
           aria-label="Défiler vers le bas"
         >
           <ChevronDown size={32} />
